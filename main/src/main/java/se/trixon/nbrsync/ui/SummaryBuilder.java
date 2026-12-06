@@ -1,4 +1,4 @@
-/* 
+/*
  * Copyright 2024 Patrik Karlström <patrik@trixon.se>.
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
@@ -19,7 +19,7 @@ import static j2html.TagCreator.*;
 import j2html.tags.specialized.DivTag;
 import java.util.ResourceBundle;
 import org.openide.util.NbBundle;
-import se.trixon.almond.util.Dict;
+import se.trixon.almond.assets.dictionaries.Dict;
 import se.trixon.nbrsync.core.ExecuteItem;
 import se.trixon.nbrsync.core.job.Job;
 import se.trixon.nbrsync.ui.editor.BaseEditor;
@@ -45,18 +45,18 @@ public class SummaryBuilder {
                 getExecTag(exec.getAfterOk(), mBundle.getString("JobEditor.runAfterOk")),
                 getExecTag(exec.getAfter(), mBundle.getString("JobEditor.runAfter")),
                 each(job.getTasks(), task -> div(
-                hr(),
-                h2(task.getName()),
-                 p(join(b(Dict.SOURCE.toString()), br(), i(task.getSource()))),
-                p(join(b(Dict.DESTINATION.toString()), br(), i(task.getDestination()))),
-                getExecTag(task.getExecuteSection().getBefore(), mBundle.getString("TaskEditor.runBefore")),
-                getExecTag(task.getExecuteSection().getAfterFail(), mBundle.getString("TaskEditor.runAfterFail")),
-                getExecTag(task.getExecuteSection().getAfterOk(), mBundle.getString("TaskEditor.runAfterOk")),
-                getExecTag(task.getExecuteSection().getAfter(), mBundle.getString("TaskEditor.runAfter")),
-                iff(task.getExecuteSection().isJobHaltOnError(), p(mBundle.getString("TaskEditor.stopJobOnError"))),
-                h3("rsync"),
-                p(task.getCommandAsString())
-        )
+                        hr(),
+                        h2(task.getName()),
+                        p(join(b(Dict.SOURCE.toString()), br(), i(task.getSource()))),
+                        p(join(b(Dict.DESTINATION.toString()), br(), i(task.getDestination()))),
+                        getExecTag(task.getExecuteSection().getBefore(), mBundle.getString("TaskEditor.runBefore")),
+                        getExecTag(task.getExecuteSection().getAfterFail(), mBundle.getString("TaskEditor.runAfterFail")),
+                        getExecTag(task.getExecuteSection().getAfterOk(), mBundle.getString("TaskEditor.runAfterOk")),
+                        getExecTag(task.getExecuteSection().getAfter(), mBundle.getString("TaskEditor.runAfter")),
+                        iff(task.getExecuteSection().isJobHaltOnError(), p(mBundle.getString("TaskEditor.stopJobOnError"))),
+                        h3("rsync"),
+                        p(task.getCommandAsString())
+                )
                 ),
                 hr()
         ));

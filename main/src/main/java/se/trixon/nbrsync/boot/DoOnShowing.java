@@ -24,10 +24,10 @@ import org.openide.util.NbBundle;
 import org.openide.windows.IOContainer;
 import org.openide.windows.OnShowing;
 import org.openide.windows.WindowManager;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.core.SystemHelper;
 import se.trixon.almond.nbp.NbHelper;
 import se.trixon.almond.nbp.dialogs.NbMessage;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.SystemHelper;
 import se.trixon.nbrsync.NbRsync;
 import se.trixon.nbrsync.core.Server;
 

@@ -1,4 +1,4 @@
-/* 
+/*
  * Copyright 2024 Patrik Karlström <patrik@trixon.se>.
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
@@ -17,7 +17,7 @@ package se.trixon.nbrsync.ui.editor;
 
 import java.util.ResourceBundle;
 import org.apache.commons.lang3.StringUtils;
-import se.trixon.almond.util.SystemHelper;
+import se.trixon.almond.core.SystemHelper;
 
 /**
  *

@@ -18,11 +18,12 @@ package se.trixon.nbrsync.actions;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 import org.openide.awt.ActionID;
+import se.trixon.almond.core.PomInfo;
+import se.trixon.almond.core.SystemHelper;
 import se.trixon.almond.nbp.core.ModuleHelper;
 import se.trixon.almond.nbp.dialogs.NbAbout;
-import se.trixon.almond.util.PomInfo;
-import se.trixon.almond.util.SystemHelper;
-import se.trixon.almond.util.swing.AboutModel;
+import se.trixon.almond.swing.AboutModel;
+import se.trixon.almond.swing.SwingHelper;
 import se.trixon.nbrsync.NbRsync;
 import se.trixon.nbrsync.ui.SummaryBuilder;
 
@@ -36,7 +37,7 @@ public final class AboutAction implements ActionListener {
     public void actionPerformed(ActionEvent e) {
         var pomInfo = new PomInfo(NbRsync.class, "se.trixon.nbrsync", "main");
         var c = SummaryBuilder.class;
-        var aboutModel = new AboutModel(SystemHelper.getBundle(c, "about"), SystemHelper.getResourceAsImageIcon(c, "logo.png"));
+        var aboutModel = new AboutModel(SystemHelper.getBundle(c, "about"), SwingHelper.getResourceAsImageIcon(c, "logo.png"));
         aboutModel.setAppDate(ModuleHelper.getBuildTime(NbRsync.class));
         aboutModel.setAppVersion(pomInfo.getVersion());
 

@@ -25,7 +25,7 @@ import javafx.beans.property.ObjectProperty;
 import javafx.beans.property.SimpleObjectProperty;
 import org.apache.commons.io.FileUtils;
 import org.apache.commons.lang3.StringUtils;
-import se.trixon.almond.util.fx.dialogs.cron.CronItem;
+import se.trixon.almond.fx.dialogs.cron.CronItem;
 import se.trixon.nbrsync.NbRsync;
 import se.trixon.nbrsync.core.BaseItem;
 import se.trixon.nbrsync.core.ProcessState;

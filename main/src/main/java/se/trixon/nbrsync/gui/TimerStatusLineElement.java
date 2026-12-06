@@ -22,9 +22,9 @@ import javax.swing.Timer;
 import javax.swing.border.EmptyBorder;
 import org.openide.awt.StatusLineElementProvider;
 import org.openide.util.lookup.ServiceProvider;
-import se.trixon.almond.util.SystemHelper;
-import se.trixon.almond.util.TimeHelper;
-import se.trixon.almond.util.swing.SwingHelper;
+import se.trixon.almond.core.SystemHelper;
+import se.trixon.almond.core.TimeHelper;
+import se.trixon.almond.swing.SwingHelper;
 import se.trixon.nbrsync.NbRsync;
 
 /**

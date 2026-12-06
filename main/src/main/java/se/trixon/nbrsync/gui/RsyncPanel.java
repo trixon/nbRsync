@@ -1,4 +1,4 @@
-/* 
+/*
  * Copyright 2024 Patrik Karlström <patrik@trixon.se>.
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
@@ -36,7 +36,7 @@ final class RsyncPanel extends javax.swing.JPanel {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
-        rsyncFileChooserPanel = new se.trixon.almond.util.swing.dialogs.FileChooserPanel();
+        rsyncFileChooserPanel = new se.trixon.almond.swing.dialogs.FileChooserPanel();
 
         java.util.ResourceBundle bundle = java.util.ResourceBundle.getBundle("se/trixon/nbrsync/gui/Bundle"); // NOI18N
         rsyncFileChooserPanel.setHeader(bundle.getString("RsyncPanel.rsyncFileChooserPanel.header")); // NOI18N
@@ -73,6 +73,6 @@ final class RsyncPanel extends javax.swing.JPanel {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private se.trixon.almond.util.swing.dialogs.FileChooserPanel rsyncFileChooserPanel;
+    private se.trixon.almond.swing.dialogs.FileChooserPanel rsyncFileChooserPanel;
     // End of variables declaration//GEN-END:variables
 }

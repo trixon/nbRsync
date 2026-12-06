@@ -16,7 +16,7 @@
 package se.trixon.nbrsync.ui.editor;
 
 import org.openide.util.NbBundle;
-import se.trixon.almond.util.Dict;
+import se.trixon.almond.assets.dictionaries.Dict;
 
 /**
  *

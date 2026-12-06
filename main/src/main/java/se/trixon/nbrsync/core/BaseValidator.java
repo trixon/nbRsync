@@ -1,4 +1,4 @@
-/* 
+/*
  * Copyright 2024 Patrik Karlström <patrik@trixon.se>.
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
@@ -18,7 +18,7 @@ package se.trixon.nbrsync.core;
 import java.io.File;
 import java.util.ResourceBundle;
 import org.openide.util.NbBundle;
-import se.trixon.almond.util.Dict;
+import se.trixon.almond.assets.dictionaries.Dict;
 import se.trixon.nbrsync.ui.editor.BaseEditor;
 
 /**

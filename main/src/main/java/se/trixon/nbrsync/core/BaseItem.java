@@ -21,7 +21,7 @@ import java.util.LinkedHashMap;
 import java.util.UUID;
 import org.apache.commons.lang3.StringUtils;
 import org.apache.commons.lang3.Strings;
-import se.trixon.almond.util.fx.control.editable_list.EditableListItem;
+import se.trixon.almond.fx.component.editable_list.EditableListItem;
 
 /**
  *

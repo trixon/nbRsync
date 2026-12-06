@@ -17,7 +17,7 @@ package se.trixon.nbrsync.core;
 
 import java.util.ArrayList;
 import java.util.List;
-import se.trixon.almond.util.Dict;
+import se.trixon.almond.assets.dictionaries.Dict;
 import se.trixon.nbrsync.core.task.Task;
 import se.trixon.nbrsync.ui.editor.BaseEditor;
 import se.trixon.nbrsync.ui.editor.TaskEditor;

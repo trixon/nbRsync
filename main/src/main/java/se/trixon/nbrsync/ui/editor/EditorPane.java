@@ -49,16 +49,15 @@ import org.openide.DialogDescriptor;
 import org.openide.DialogDisplayer;
 import org.openide.util.Exceptions;
 import org.openide.util.NbBundle;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.core.TimeHelper;
+import se.trixon.almond.fx.FxHelper;
+import se.trixon.almond.fx.MaterialIcon;
+import se.trixon.almond.fx.component.editable_list.EditableList;
 import se.trixon.almond.nbp.Almond;
 import se.trixon.almond.nbp.fx.FxDialogPanel;
 import se.trixon.almond.nbp.fx.NbEditableList;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.SystemHelper;
-import se.trixon.almond.util.TimeHelper;
-import se.trixon.almond.util.fx.FxHelper;
-import se.trixon.almond.util.fx.control.editable_list.EditableList;
-import se.trixon.almond.util.icons.material.MaterialIcon;
-import se.trixon.almond.util.swing.SwingHelper;
+import se.trixon.almond.swing.SwingHelper;
 import se.trixon.nbrsync.NbRsync;
 import se.trixon.nbrsync.core.BaseItem;
 import se.trixon.nbrsync.core.BaseManager;
@@ -392,7 +391,7 @@ public class EditorPane extends TabPane {
                     }
                 }
 
-                SystemHelper.copyToClipboard(command);
+                FxHelper.copyToClipboard(command);
             });
             copyRsyncAction.setGraphic(MaterialIcon._Content.CONTENT_COPY.getImageView(FxHelper.getUIScaled(16)));
 
